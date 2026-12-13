@@ -928,8 +928,8 @@ function openDatePopover(input, trigger) {
   activePop = pop;
 
   const rect = trigger.getBoundingClientRect();
-  pop.style.top = Math.min(rect.bottom + 6, window.innerHeight - 320) + "px";
-  pop.style.left = Math.min(rect.left, window.innerWidth - 286) + "px";
+  pop.style.top = Math.max(8, Math.min(rect.bottom + 6, window.innerHeight - 320)) + "px";
+  pop.style.left = Math.max(8, Math.min(rect.left, window.innerWidth - 286)) + "px";
 
   function render() {
     const title = new Date(y, m, 1).toLocaleString("en-US", { month: "long", year: "numeric" });
@@ -980,9 +980,10 @@ function openSelectPopover(select, trigger) {
   activePop = pop;
 
   const rect = trigger.getBoundingClientRect();
-  pop.style.minWidth = Math.max(rect.width, 170) + "px";
-  pop.style.top = Math.min(rect.bottom + 6, window.innerHeight - 260) + "px";
-  pop.style.left = Math.min(rect.left, window.innerWidth - 190) + "px";
+  const minW = Math.max(rect.width, 170);
+  pop.style.minWidth = minW + "px";
+  pop.style.top = Math.max(8, Math.min(rect.bottom + 6, window.innerHeight - 260)) + "px";
+  pop.style.left = Math.max(8, Math.min(rect.left, window.innerWidth - minW - 10)) + "px";
 
   pop.querySelectorAll(".gsp-option").forEach(b => b.addEventListener("click", (e) => {
     e.stopPropagation();
