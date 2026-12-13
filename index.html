@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Expense Tracker | Personal Finance Dashboard</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-  <link rel="shortcut icon" href="expense-tracker-app-icon.svg" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker | Personal Finance Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="expense-tracker-app-icon.svg?v=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
 </head>
 <body>
 
@@ -17,37 +17,64 @@
   <!-- ===================== MOBILE TOP HEADER ===================== -->
   <header class="mobile-header">
     <button class="icon-btn" id="mobileMenuBtn" aria-label="Open menu">☰</button>
-    <div class="mobile-logo"><span class="logo-mark">💰</span> Expense Tracker</div>
-    <button class="icon-btn" id="mobileThemeBtn" aria-label="Toggle theme">🌙</button>
+    <div class="mobile-logo">
+      <img src="expense-tracker-app-icon.svg?v=1" alt="Expense Tracker Logo" class="brand-logo-img xs">
+      <span>Expense<span>Tracker</span></span>
+    </div>
+    <button class="icon-btn" id="mobileThemeBtn" aria-label="Toggle theme">☀️</button>
   </header>
 
-  <!-- ===================== SIDEBAR ===================== -->
+  <!-- ===================== GLASSY SIDEBAR ===================== -->
   <aside class="sidebar" id="sidebar">
+    <div class="sidebar-glow glow-1"></div>
+    <div class="sidebar-glow glow-2"></div>
+
     <div class="sidebar-header">
-      <div class="logo-mark">💰</div>
-      <span class="app-name">Expense<span>Tracker</span></span>
+      <img src="expense-tracker-app-icon.svg?v=1" alt="Expense Tracker Logo" class="brand-logo-img sm">
+      <div class="sidebar-brand-text">
+        <span class="app-name">Expense<span>Tracker</span></span>
+        <span class="app-sub">Personal Finance</span>
+      </div>
       <button class="sidebar-close" id="sidebarCloseBtn" aria-label="Close menu">&times;</button>
     </div>
 
     <nav class="sidebar-nav">
-      <button class="nav-item active" data-page="dashboard"><span class="nav-icon">🏠</span> Dashboard</button>
-      <button class="nav-item" data-page="all-expenses"><span class="nav-icon">📄</span> All Expenses</button>
-      <button class="nav-item" data-page="add-expense"><span class="nav-icon">➕</span> Add Expense</button>
-      <button class="nav-item" data-page="monthly-summary"><span class="nav-icon">📅</span> Monthly Summary</button>
-      <button class="nav-item" data-page="category-analysis"><span class="nav-icon">📊</span> Category Analysis</button>
-      <button class="nav-item" data-page="settings"><span class="nav-icon">⚙️</span> Settings</button>
+      <button class="nav-item active" data-page="dashboard">
+        <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        <span>Dashboard</span>
+      </button>
+      <button class="nav-item" data-page="all-expenses">
+        <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+        <span>All Expenses</span>
+      </button>
+      <button class="nav-item" data-page="add-expense">
+        <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+        <span>Add Expense</span>
+      </button>
+      <button class="nav-item" data-page="monthly-summary">
+        <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <span>Monthly Summary</span>
+      </button>
+      <button class="nav-item" data-page="category-analysis">
+        <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+        <span>Category Analysis</span>
+      </button>
+      <button class="nav-item" data-page="settings">
+        <svg class="nav-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span>Settings</span>
+      </button>
     </nav>
 
     <div class="sidebar-footer">
       <div class="user-profile">
-        <div class="user-avatar">U</div>
+        <div class="user-avatar">Y</div>
         <div class="user-info">
           <span class="user-name">Personal Account</span>
-          <span class="user-role">Local Storage</span>
+          <span class="user-role" id="sidebarCurrencyLabel">Currency: ₹ INR</span>
         </div>
       </div>
-      <button class="theme-toggle" id="themeToggleBtn" title="Toggle dark mode">
-        <span id="themeIcon">🌙</span>
+      <button class="theme-toggle" id="themeToggleBtn" title="Toggle dark/light mode">
+        <span id="themeIcon">☀️</span>
       </button>
     </div>
   </aside>
@@ -59,12 +86,20 @@
 
     <!-- ============ DASHBOARD PAGE ============ -->
     <section class="page active" id="page-dashboard">
-      <div class="page-header">
+      <div class="hero-banner">
         <div>
           <h1 id="greetingText">Good evening 👋</h1>
-          <p class="page-subtitle">Here's your spending overview.</p>
+          <p class="hero-subtitle" id="dateIndicator">—</p>
         </div>
-        <div class="date-indicator" id="dateIndicator">—</div>
+        <div class="budget-widget">
+          <div class="budget-widget-top">
+            <span>Monthly Budget</span>
+            <strong id="budgetWidgetText">Not Set</strong>
+          </div>
+          <div class="budget-track">
+            <div class="budget-fill" id="budgetWidgetFill" style="width: 0%"></div>
+          </div>
+        </div>
       </div>
 
       <div class="summary-cards">
@@ -111,12 +146,22 @@
           <div id="recentExpensesList"></div>
         </div>
 
-        <div class="panel top-category-panel">
-          <div class="panel-header">
-            <h2>Top Categories</h2>
-            <button class="btn btn-text" data-nav="category-analysis">Details →</button>
+        <div class="dashboard-side-col">
+          <div class="panel top-category-panel">
+            <div class="panel-header">
+              <h2>Top Categories</h2>
+              <button class="btn btn-text" data-nav="category-analysis">Details →</button>
+            </div>
+            <div id="dashboardCategoryList"></div>
           </div>
-          <div id="dashboardCategoryList"></div>
+
+          <div class="panel recurring-panel">
+            <div class="panel-header">
+              <h2>Quick Recurring Bills</h2>
+              <button class="btn btn-text" data-nav="add-expense">+ New</button>
+            </div>
+            <div id="recurringQuickList"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -126,15 +171,18 @@
       <div class="page-header">
         <div>
           <h1>All Expenses</h1>
-          <p class="page-subtitle">Browse, search and manage every recorded expense.</p>
+          <p class="page-subtitle">Browse, search, sort, and export your expenses.</p>
         </div>
-        <button class="btn btn-primary" data-nav="add-expense">+ Add Expense</button>
+        <div class="header-btn-group">
+          <button class="btn btn-secondary" id="exportFilteredCsvBtn">⬇ Export Filtered CSV</button>
+          <button class="btn btn-primary" data-nav="add-expense">+ Add Expense</button>
+        </div>
       </div>
 
       <div class="panel">
         <div class="toolbar">
           <div class="search-box">
-            <span class="search-icon">🔍</span>
+            <svg class="search-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             <input type="text" id="searchInput" placeholder="Search by ID, category or description...">
           </div>
         </div>
@@ -176,10 +224,10 @@
             <thead>
               <tr>
                 <th>ID</th>
-                <th>Amount</th>
-                <th>Category</th>
+                <th class="sortable" data-sort="amount">Amount <span class="sort-ind" id="sortIndAmount"></span></th>
+                <th class="sortable" data-sort="category">Category <span class="sort-ind" id="sortIndCategory"></span></th>
                 <th>Description</th>
-                <th>Date</th>
+                <th class="sortable" data-sort="date">Date <span class="sort-ind" id="sortIndDate">▼</span></th>
                 <th>Actions</th>
               </tr>
             </thead>
@@ -201,7 +249,7 @@
       <div class="page-header">
         <div>
           <h1>Add Expense</h1>
-          <p class="page-subtitle">Record a new transaction to keep your budget up to date.</p>
+          <p class="page-subtitle">Record a new transaction or save it as a recurring bill.</p>
         </div>
       </div>
 
@@ -209,7 +257,7 @@
         <form id="addExpenseForm" novalidate>
           <div class="form-grid">
             <div class="form-group">
-              <label for="expenseAmount">Amount (₹) <span class="required">*</span></label>
+              <label for="expenseAmount">Amount <span class="required">*</span></label>
               <input type="number" id="expenseAmount" step="0.01" min="0.01" placeholder="e.g. 450.00">
               <span class="field-error" id="errorAmount"></span>
             </div>
@@ -229,6 +277,12 @@
               <label for="expenseDate">Date <span class="required">*</span></label>
               <input type="date" id="expenseDate">
               <span class="field-error" id="errorDate"></span>
+            </div>
+            <div class="form-group" style="justify-content: flex-end;">
+              <label class="checkbox-inline">
+                <input type="checkbox" id="saveAsRecurring">
+                <span>Save as Quick Recurring Bill</span>
+              </label>
             </div>
           </div>
           <div class="form-actions">
@@ -363,7 +417,39 @@
       <div class="page-header">
         <div>
           <h1>Settings</h1>
-          <p class="page-subtitle">Manage your preferences and data.</p>
+          <p class="page-subtitle">Manage your budget, categories, currency, and backups.</p>
+        </div>
+      </div>
+
+      <div class="settings-grid">
+        <div class="panel">
+          <div class="panel-header"><h2>Monthly Budget &amp; Currency</h2></div>
+          <form id="budgetCurrencyForm" class="settings-form">
+            <div class="form-group">
+              <label for="monthlyBudgetInput">Monthly Budget Limit (0 to disable)</label>
+              <input type="number" id="monthlyBudgetInput" min="0" step="100" placeholder="e.g. 25000">
+            </div>
+            <div class="form-group">
+              <label for="currencySelect">Currency Symbol</label>
+              <select id="currencySelect">
+                <option value="₹">₹ INR (Indian Rupee)</option>
+                <option value="$">$ USD (US Dollar)</option>
+                <option value="€">€ EUR (Euro)</option>
+                <option value="£">£ GBP (British Pound)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Save Preferences</button>
+          </form>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header"><h2>Custom Categories</h2></div>
+          <form id="addCategoryForm" class="custom-cat-form">
+            <input type="text" id="customCatName" placeholder="Category name (e.g. Pets)" required>
+            <input type="text" id="customCatIcon" placeholder="Icon (e.g. 🐾)" maxlength="4">
+            <button type="submit" class="btn btn-primary btn-sm">+ Add</button>
+          </form>
+          <div id="customCategoriesList" class="custom-cat-list"></div>
         </div>
       </div>
 
@@ -372,23 +458,46 @@
         <div class="setting-row">
           <div>
             <h3>Dark Mode</h3>
-            <p>Switch between light and dark theme. Your preference is saved automatically.</p>
+            <p>Switch between Midnight Indigo Dark and Light theme.</p>
           </div>
           <label class="switch">
-            <input type="checkbox" id="darkModeSwitch">
+            <input type="checkbox" id="darkModeSwitch" checked>
             <span class="slider"></span>
           </label>
         </div>
       </div>
 
       <div class="panel">
-        <div class="panel-header"><h2>Data Management</h2></div>
+        <div class="panel-header"><h2>Data Management &amp; Backups</h2></div>
         <div class="setting-row">
           <div>
-            <h3>Export Data</h3>
-            <p>Download all your expenses as a CSV file.</p>
+            <h3>Export All Expenses (CSV)</h3>
+            <p>Download all your expenses as a formula-safe CSV file.</p>
           </div>
           <button class="btn btn-secondary" id="exportCsvBtn">⬇ Export CSV</button>
+        </div>
+        <div class="setting-row">
+          <div>
+            <h3>JSON Backup &amp; Restore</h3>
+            <p>Save or restore all expenses, categories, recurring bills, and budget settings.</p>
+          </div>
+          <div class="header-btn-group">
+            <button class="btn btn-primary" id="exportJsonBtn">💾 Backup JSON</button>
+            <label class="btn btn-secondary file-btn">
+              📥 Restore JSON
+              <input type="file" id="importJsonInput" accept=".json" hidden>
+            </label>
+          </div>
+        </div>
+        <div class="setting-row">
+          <div>
+            <h3>Import CSV</h3>
+            <p>Import expenses from CSV (<code>Amount,Category,Description,Date</code>).</p>
+          </div>
+          <label class="btn btn-secondary file-btn">
+            📤 Import CSV
+            <input type="file" id="importCsvInput" accept=".csv,text/csv" hidden>
+          </label>
         </div>
         <div class="setting-row">
           <div>
@@ -397,11 +506,6 @@
           </div>
           <button class="btn btn-danger" id="clearAllBtn">Clear All Data</button>
         </div>
-      </div>
-
-      <div class="panel">
-        <div class="panel-header"><h2>About</h2></div>
-        <p class="about-text">Personal Expense Tracker — a fully client-side finance dashboard built with HTML, CSS and vanilla JavaScript. All data is stored securely in your browser's local storage; nothing is sent anywhere.</p>
       </div>
     </section>
 
@@ -419,7 +523,7 @@
       <input type="hidden" id="editId">
       <div class="form-grid">
         <div class="form-group">
-          <label for="editAmount">Amount (₹) <span class="required">*</span></label>
+          <label for="editAmount">Amount <span class="required">*</span></label>
           <input type="number" id="editAmount" step="0.01" min="0.01">
           <span class="field-error" id="editErrorAmount"></span>
         </div>
@@ -465,6 +569,6 @@
 <!-- ===================== TOAST CONTAINER ===================== -->
 <div class="toast-container" id="toastContainer"></div>
 
-<script src="script.js"></script>
+<script src="script.js?v=1"></script>
 </body>
 </html>
